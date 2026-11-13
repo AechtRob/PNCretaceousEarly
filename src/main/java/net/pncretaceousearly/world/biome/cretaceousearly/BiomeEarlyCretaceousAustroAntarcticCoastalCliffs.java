@@ -124,8 +124,8 @@ public class BiomeEarlyCretaceousAustroAntarcticCoastalCliffs extends ElementsLe
 						NEST_GENERATOR.generate(worldIn, rand, blockpos, 102, new EntityPrehistoricFloraMythunga(worldIn));
 					}
 
-//					i = rand.nextInt(36) + 24;
-//
+					i = rand.nextInt(36) + 24;
+
 //					for (int j = 0; j < i; ++j)
 //					{
 //						int k = rand.nextInt(16) + 8;
