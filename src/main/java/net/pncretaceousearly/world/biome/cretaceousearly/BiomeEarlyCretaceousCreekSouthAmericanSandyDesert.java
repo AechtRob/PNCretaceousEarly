@@ -65,6 +65,7 @@ public class BiomeEarlyCretaceousCreekSouthAmericanSandyDesert extends ElementsL
 
 		protected static final WorldGenNullTree NULL_TREE = new WorldGenNullTree(false);
 		protected static final WorldGenBrachyphyllumTree BRACHYPHYLLUM_TREE = new WorldGenBrachyphyllumTree(false);
+		protected static final WorldGenMiroviaTree MIROVIA_TREE = new WorldGenMiroviaTree(false);
 
 
 		protected static final WorldGenReef REEF_GENERATOR = new WorldGenReef();
@@ -94,6 +95,9 @@ public class BiomeEarlyCretaceousCreekSouthAmericanSandyDesert extends ElementsL
 		public WorldGenAbstractTree getRandomTreeFeature(Random rand)
 		{
 			if (rand.nextInt(24) == 0) {
+				if (rand.nextBoolean()) {
+					return MIROVIA_TREE;
+				}
 				return BRACHYPHYLLUM_TREE;
 			}
 			return NULL_TREE;
