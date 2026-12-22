@@ -9,11 +9,11 @@ public class GenLayerAddNAmericaForest extends GenLayer
 {
 
     public static Biome N_AMERICA_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica"));
-    public static int N_AMERICA_LAND_ID =  Biome.getIdForBiome(N_AMERICA_LAND);
+    public final int N_AMERICA_LAND_ID =  Biome.getIdForBiome(N_AMERICA_LAND);
     public static Biome N_AMERICA_LAND_2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_forest"));
-    public static int N_AMERICA_LAND_2_ID =  Biome.getIdForBiome(N_AMERICA_LAND_2);
+    public final int N_AMERICA_LAND_2_ID =  Biome.getIdForBiome(N_AMERICA_LAND_2);
     public static Biome N_AMERICA_LAND_3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_lagoons"));
-    public static int N_AMERICA_LAND_3_ID =  Biome.getIdForBiome(N_AMERICA_LAND_3);
+    public final int N_AMERICA_LAND_3_ID =  Biome.getIdForBiome(N_AMERICA_LAND_3);
 
     public GenLayerAddNAmericaForest(long seed, GenLayer genLayer)
     {

@@ -10,14 +10,14 @@ public class GenLayerCretaceousDiversifyNAmerica extends GenLayer
 {
 
     public Biome CRETACEOUS_EARLY_NAMERICA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica"));
-    public int CRETACEOUS_EARLY_NAMERICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_NAMERICA);
+    public final int CRETACEOUS_EARLY_NAMERICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_NAMERICA);
     public Biome CRETACEOUS_EARLY_NAMERICA_LAGOONS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_lagoons"));
-    public int CRETACEOUS_EARLY_NAMERICA_LAGOONS_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_NAMERICA_LAGOONS);
+    public final int CRETACEOUS_EARLY_NAMERICA_LAGOONS_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_NAMERICA_LAGOONS);
 
     public Biome CRETACEOUS_EARLY_EUROPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe"));
-    public int CRETACEOUS_EARLY_EUROPE_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_EUROPE);
+    public final int CRETACEOUS_EARLY_EUROPE_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_EUROPE);
     public Biome EARLY_CRETACEOUS_EUROPE_FIELD = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_field"));
-    public int EARLY_CRETACEOUS_EUROPE_FIELD_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_FIELD);
+    public final int EARLY_CRETACEOUS_EUROPE_FIELD_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_FIELD);
 
     public GenLayerCretaceousDiversifyNAmerica(long seed, GenLayer genLayer)
     {

@@ -9,18 +9,18 @@ public class GenLayerDeepOceanTransition extends GenLayer
 {
 
     public static Biome OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean"));
-    public static int OCEAN_ID =  Biome.getIdForBiome(OCEAN);
+    public final int OCEAN_ID =  Biome.getIdForBiome(OCEAN);
     public static Biome OCEAN_TRANSITION = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_transition"));
-    public static int OCEAN_TRANSITION_ID =  Biome.getIdForBiome(OCEAN_TRANSITION);
+    public final int OCEAN_TRANSITION_ID =  Biome.getIdForBiome(OCEAN_TRANSITION);
 
     public static Biome OCEAN_SHORE_TETHYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys"));
-    public static int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
+    public final int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
     public static Biome OCEAN_SHORE_ATLANTIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_atlantic"));
-    public static int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
+    public final int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
     public static Biome OCEAN_SHORE_SOUTHERN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_southern"));
-    public static int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
+    public final int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
     public static Biome OCEAN_SHORE_PACIFIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_pacific"));
-    public static int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
+    public final int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
 
 
     public GenLayerDeepOceanTransition(long seed, GenLayer genLayer)
@@ -72,7 +72,7 @@ public class GenLayerDeepOceanTransition extends GenLayer
         return aint1;
     }
 
-    public static boolean isNotDeepSea(int i) {
+    public boolean isNotDeepSea(int i) {
         return i != OCEAN_ID && i != OCEAN_TRANSITION_ID;
     }
     

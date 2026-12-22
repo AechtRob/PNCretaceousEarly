@@ -10,9 +10,9 @@ import net.pncretaceousearly.world.biome.cretaceousearly.BiomeEarlyCretaceousLan
 public class GenLayerEuropeCopse extends GenLayer {
 
     public Biome FIELD = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_field"));
-    public int FIELD_ID =  Biome.getIdForBiome(FIELD);
+    public final int FIELD_ID =  Biome.getIdForBiome(FIELD);
     public Biome COPSE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_field_copse"));
-    public int COPSE_ID =  Biome.getIdForBiome(COPSE);
+    public final int COPSE_ID =  Biome.getIdForBiome(COPSE);
 
     private final int CopseBiomes[] = new int[] {
             FIELD_ID,

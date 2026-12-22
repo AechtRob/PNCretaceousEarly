@@ -9,10 +9,10 @@ public class GenLayerAfricaSavanna extends GenLayer
 {
 
     public static Biome AFRO_MOUNTAINS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa"));
-    public static int AFRO_MOUNTAINS_ID =  Biome.getIdForBiome(AFRO_MOUNTAINS);
+    public final int AFRO_MOUNTAINS_ID =  Biome.getIdForBiome(AFRO_MOUNTAINS);
 
     public static Biome AFRO_SAVANNA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_savanna"));
-    public static int AFRO_SAVANNA_ID =  Biome.getIdForBiome(AFRO_SAVANNA);
+    public final int AFRO_SAVANNA_ID =  Biome.getIdForBiome(AFRO_SAVANNA);
 
 
     public GenLayerAfricaSavanna(long seed, GenLayer genLayer)

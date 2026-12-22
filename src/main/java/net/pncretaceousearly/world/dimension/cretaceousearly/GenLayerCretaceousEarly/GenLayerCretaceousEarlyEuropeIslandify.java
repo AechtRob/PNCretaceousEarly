@@ -11,78 +11,78 @@ public class GenLayerCretaceousEarlyEuropeIslandify extends GenLayer
 {
 
     public Biome EARLY_CRETACEOUS_RIVER_TETHYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys"));
-    public int EARLY_CRETACEOUS_RIVER_TETHYS_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_RIVER_TETHYS);
+    public final int EARLY_CRETACEOUS_RIVER_TETHYS_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_RIVER_TETHYS);
 
     public Biome CRETACEOUS_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean"));
-    public int CRETACEOUS_OCEAN_ID =  Biome.getIdForBiome(CRETACEOUS_OCEAN);
+    public final int CRETACEOUS_OCEAN_ID =  Biome.getIdForBiome(CRETACEOUS_OCEAN);
 
     public Biome AUS_INLAND_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_inland_sea_australia"));
-    public int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
+    public final int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
     public Biome N_AMERICA_INLAND_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_inland_sea_north_america"));
-    public int N_AMERICA_INLAND_SEA_ID =  Biome.getIdForBiome(N_AMERICA_INLAND_SEA);
+    public final int N_AMERICA_INLAND_SEA_ID =  Biome.getIdForBiome(N_AMERICA_INLAND_SEA);
 
     public Biome OCEAN_SHORE_TETHYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys"));
-    public int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
+    public final int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
     public Biome OCEAN_SHORE_ATLANTIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_atlantic"));
-    public int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
+    public final int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
     public Biome OCEAN_SHORE_SOUTHERN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_southern"));
-    public int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
+    public final int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
     public Biome OCEAN_SHORE_PACIFIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_pacific"));
-    public int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
+    public final int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
 
     public Biome EARLY_CRETACEOUS_BEACH_AFRICA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_africa"));
-    public int EARLY_CRETACEOUS_BEACH_AFRICA_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_AFRICA);
+    public final int EARLY_CRETACEOUS_BEACH_AFRICA_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_AFRICA);
     public Biome CRETACEOUS_BEACH_AFRICA_ROCKY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_afroamerica_rocky"));
-    public int CRETACEOUS_BEACH_AFRICA_ROCKY_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_AFRICA_ROCKY);
+    public final int CRETACEOUS_BEACH_AFRICA_ROCKY_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_AFRICA_ROCKY);
     public Biome CRETACEOUS_BEACH_AFRICA_RED = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_afroamerica_red"));
-    public int CRETACEOUS_BEACH_AFRICA_RED_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_AFRICA_RED);
+    public final int CRETACEOUS_BEACH_AFRICA_RED_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_AFRICA_RED);
 
     public Biome EARLY_CRETACEOUS_BEACH_EUROPE_1 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_europe_ferny"));
-    public int EARLY_CRETACEOUS_BEACH_EUROPE_1_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_1);
+    public final int EARLY_CRETACEOUS_BEACH_EUROPE_1_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_1);
     public Biome EARLY_CRETACEOUS_BEACH_EUROPE_2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_europe_dry"));
-    public int EARLY_CRETACEOUS_BEACH_EUROPE_2_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_2);
+    public final int EARLY_CRETACEOUS_BEACH_EUROPE_2_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_2);
     public Biome EARLY_CRETACEOUS_BEACH_EUROPE_3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_europe_swamp"));
-    public int EARLY_CRETACEOUS_BEACH_EUROPE_3_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_3);
+    public final int EARLY_CRETACEOUS_BEACH_EUROPE_3_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_EUROPE_3);
     public Biome EARLY_CRETACEOUS_BEACH_NA_1 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_namerica_cove"));
-    public int EARLY_CRETACEOUS_BEACH_NA_1_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_NA_1);
+    public final int EARLY_CRETACEOUS_BEACH_NA_1_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_NA_1);
 
 
     public Biome EARLY_CRETACEOUS_BEACH_ASIA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_asia"));
-    public int EARLY_CRETACEOUS_BEACH_ASIA_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_ASIA);
+    public final int EARLY_CRETACEOUS_BEACH_ASIA_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_ASIA);
     public Biome EARLY_CRETACEOUS_BEACH_AUS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_australia_antarctica"));
-    public int EARLY_CRETACEOUS_BEACH_AUS_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_AUS);
+    public final int EARLY_CRETACEOUS_BEACH_AUS_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_BEACH_AUS);
     public Biome CRETACEOUS_BEACH_ASIA_CRAGGY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_beach_asia_craggy"));
-    public int CRETACEOUS_BEACH_ASIA_CRAGGY_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_ASIA_CRAGGY);
+    public final int CRETACEOUS_BEACH_ASIA_CRAGGY_ID =  Biome.getIdForBiome(CRETACEOUS_BEACH_ASIA_CRAGGY);
 
     public Biome EARLY_CRETACEOUS_SWAMP_EUROPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe"));
-    public int EARLY_CRETACEOUS_SWAMP_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_SWAMP_EUROPE);
+    public final int EARLY_CRETACEOUS_SWAMP_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_SWAMP_EUROPE);
     public Biome EARLY_CRETACEOUS_DRY_EUROPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_maquis"));
-    public int EARLY_CRETACEOUS_DRY_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_DRY_EUROPE);
+    public final int EARLY_CRETACEOUS_DRY_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_DRY_EUROPE);
     public Biome EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_swamp_lakes_edge"));
-    public int EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_EDGE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_EDGE);
+    public final int EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_EDGE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_EDGE);
     public Biome EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_swamp_lakes"));
-    public int EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES);
+    public final int EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_EUROPE_SWAMP_LAKES);
     public Biome EARLY_CRETACEOUS_FIELD_EUROPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_field"));
-    public int EARLY_CRETACEOUS_FIELD_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_FIELD_EUROPE);
+    public final int EARLY_CRETACEOUS_FIELD_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_FIELD_EUROPE);
     public Biome EARLY_CRETACEOUS_COPSE_EUROPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_field_copse"));
-    public int EARLY_CRETACEOUS_COPSE_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_COPSE_EUROPE);
+    public final int EARLY_CRETACEOUS_COPSE_EUROPE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_COPSE_EUROPE);
 
     public static Biome N_AMERICA_1 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica"));
-    public static int N_AMERICA_1_ID =  Biome.getIdForBiome(N_AMERICA_1);
+    public final int N_AMERICA_1_ID =  Biome.getIdForBiome(N_AMERICA_1);
     public static Biome N_AMERICA_2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_mountains"));
-    public static int N_AMERICA_2_ID =  Biome.getIdForBiome(N_AMERICA_2);
+    public final int N_AMERICA_2_ID =  Biome.getIdForBiome(N_AMERICA_2);
     public static Biome N_AMERICA_3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_foothills"));
-    public static int N_AMERICA_3_ID =  Biome.getIdForBiome(N_AMERICA_3);
+    public final int N_AMERICA_3_ID =  Biome.getIdForBiome(N_AMERICA_3);
     public static Biome N_AMERICA_4 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_shrubland"));
-    public static int N_AMERICA_4_ID =  Biome.getIdForBiome(N_AMERICA_4);
+    public final int N_AMERICA_4_ID =  Biome.getIdForBiome(N_AMERICA_4);
     public static Biome N_AMERICA_5 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_shrubland_copse"));
-    public static int N_AMERICA_5_ID =  Biome.getIdForBiome(N_AMERICA_5);
+    public final int N_AMERICA_5_ID =  Biome.getIdForBiome(N_AMERICA_5);
     public static Biome N_AMERICA_6 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_transition"));
-    public static int N_AMERICA_6_ID =  Biome.getIdForBiome(N_AMERICA_6);
+    public final int N_AMERICA_6_ID =  Biome.getIdForBiome(N_AMERICA_6);
     public static Biome N_AMERICA_7 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_forest"));
-    public static int N_AMERICA_7_ID =  Biome.getIdForBiome(N_AMERICA_7);
+    public final int N_AMERICA_7_ID =  Biome.getIdForBiome(N_AMERICA_7);
     public static Biome N_AMERICA_8 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_lagoons"));
-    public static int N_AMERICA_8_ID =  Biome.getIdForBiome(N_AMERICA_8);
+    public final int N_AMERICA_8_ID =  Biome.getIdForBiome(N_AMERICA_8);
 
     public GenLayerCretaceousEarlyEuropeIslandify(long seed, GenLayer genLayer)
     {
@@ -198,7 +198,7 @@ public class GenLayerCretaceousEarlyEuropeIslandify extends GenLayer
                 || biomeID == EARLY_CRETACEOUS_COPSE_EUROPE_ID;
     }
 
-    public static boolean isEurope(int i) {
+    public boolean isEurope(int i) {
         Biome biome = Biome.getBiome(i);
         if (biome instanceof BiomeCretaceousEarly) {
             BiomeCretaceousEarly biomeC = (BiomeCretaceousEarly) biome;
@@ -207,7 +207,7 @@ public class GenLayerCretaceousEarlyEuropeIslandify extends GenLayer
         return false;
     }
 
-    public static boolean isNAmerica(int i) {
+    public boolean isNAmerica(int i) {
         return i == N_AMERICA_1_ID
                 || i == N_AMERICA_2_ID
                 || i == N_AMERICA_3_ID

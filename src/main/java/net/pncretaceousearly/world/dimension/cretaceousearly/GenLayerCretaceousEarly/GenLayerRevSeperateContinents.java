@@ -11,13 +11,13 @@ public class GenLayerRevSeperateContinents extends GenLayer
 {
 
     public static Biome OCEAN_SHORE_TETHYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys"));
-    public static int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
+    public final int OCEAN_SHORE_TETHYS_ID =  Biome.getIdForBiome(OCEAN_SHORE_TETHYS);
     public static Biome OCEAN_SHORE_ATLANTIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_atlantic"));
-    public static int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
+    public final int OCEAN_SHORE_ATLANTIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_ATLANTIC);
     public static Biome OCEAN_SHORE_SOUTHERN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_southern"));
-    public static int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
+    public final int OCEAN_SHORE_SOUTHERN_ID =  Biome.getIdForBiome(OCEAN_SHORE_SOUTHERN);
     public static Biome OCEAN_SHORE_PACIFIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_pacific"));
-    public static int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
+    public final int OCEAN_SHORE_PACIFIC_ID =  Biome.getIdForBiome(OCEAN_SHORE_PACIFIC);
 
     private final int AsiaSeas[] = new int[] {
             OCEAN_SHORE_TETHYS_ID,
@@ -199,9 +199,10 @@ public class GenLayerRevSeperateContinents extends GenLayer
     }
 
     public static boolean isSea(int i) {
-        return i == OCEAN_SHORE_TETHYS_ID
-                || i == OCEAN_SHORE_ATLANTIC_ID
-                || i == OCEAN_SHORE_SOUTHERN_ID
-                || i == OCEAN_SHORE_PACIFIC_ID;
+        Biome shore = Biome.getBiome(i);
+        return shore == OCEAN_SHORE_TETHYS
+                || shore == OCEAN_SHORE_ATLANTIC
+                || shore == OCEAN_SHORE_SOUTHERN
+                || shore == OCEAN_SHORE_PACIFIC;
     }
 }

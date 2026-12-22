@@ -11,22 +11,22 @@ import net.pncretaceousearly.world.biome.cretaceousearly.BiomeEarlyCretaceousLan
 public class GenLayerCretaceousDiversifyAfricaSAmerica2 extends GenLayer {
 
     public Biome CRETACEOUS_EARLY_AFRICA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa"));
-    public int CRETACEOUS_EARLY_AFRICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA);
+    public final int CRETACEOUS_EARLY_AFRICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA);
     public Biome CRETACEOUS_EARLY_AFRICA_SWAMP = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_swamp"));
-    public int CRETACEOUS_EARLY_AFRICA_SWAMP_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA_SWAMP);
+    public final int CRETACEOUS_EARLY_AFRICA_SWAMP_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA_SWAMP);
     public Biome CRETACEOUS_EARLY_AFRICA_SWAMP_OPEN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_swamp_open"));
-    public int CRETACEOUS_EARLY_AFRICA_SWAMP_OPEN_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA_SWAMP_OPEN);
+    public final int CRETACEOUS_EARLY_AFRICA_SWAMP_OPEN_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_AFRICA_SWAMP_OPEN);
 
     public Biome CRETACEOUS_EARLY_SAMERICA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica"));
-    public int CRETACEOUS_EARLY_SAMERICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA);
+    public final int CRETACEOUS_EARLY_SAMERICA_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA);
     public Biome CRETACEOUS_EARLY_SAMERICA_FOREST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_patagonia"));
-    public int CRETACEOUS_EARLY_SAMERICA_FOREST_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_FOREST);
+    public final int CRETACEOUS_EARLY_SAMERICA_FOREST_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_FOREST);
     public Biome CRETACEOUS_EARLY_SAMERICA_ARID = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_arid"));
-    public int CRETACEOUS_EARLY_SAMERICA_ARID_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_ARID);
+    public final int CRETACEOUS_EARLY_SAMERICA_ARID_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_ARID);
     public Biome CRETACEOUS_EARLY_SAMERICA_DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_sandy_desert"));
-    public int CRETACEOUS_EARLY_SAMERICA_DESERT_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_DESERT);
+    public final int CRETACEOUS_EARLY_SAMERICA_DESERT_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_DESERT);
     public Biome CRETACEOUS_EARLY_SAMERICA_FLAT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_flats"));
-    public int CRETACEOUS_EARLY_SAMERICA_FLAT_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_FLAT);
+    public final int CRETACEOUS_EARLY_SAMERICA_FLAT_ID =  Biome.getIdForBiome(CRETACEOUS_EARLY_SAMERICA_FLAT);
 
 
     private final int[] AfricaBiomes = new int[] {

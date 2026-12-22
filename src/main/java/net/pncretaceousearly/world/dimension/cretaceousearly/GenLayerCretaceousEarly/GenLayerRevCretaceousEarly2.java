@@ -14,13 +14,11 @@ public class GenLayerRevCretaceousEarly2 {
         GenLayer biomes = new GenLayerRevSeedContinents(1L);
         biomes = new GenLayerFuzzyZoom(2000L, biomes);
 
-        //biomes = new GenLayerAustroAntarcticContinent(654L, biomes);
 
         biomes = new GenLayerFuzzyZoom(2001L, biomes);
 
         biomes = new GenLayerRevSplitAfroAmerica(1975L, biomes);
         biomes = new GenLayerRevSeperateContinents(378L, biomes);
-        //biomes = new GenLayerCretaceousEarlyBiomesDiversifyEuropeAfricaAsia(2541L, biomes);
         biomes = new GenLayerDeepOcean(2665L, biomes);
         biomes = new GenLayerZoom(1001L, biomes);
 

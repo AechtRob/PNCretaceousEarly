@@ -9,10 +9,10 @@ public class GenLayerOceanCrags extends GenLayer
 {
 
     public static Biome OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean"));
-    public static int OCEAN_ID =  Biome.getIdForBiome(OCEAN);
+    public final int OCEAN_ID =  Biome.getIdForBiome(OCEAN);
 
     public static Biome CRAGS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_crags"));
-    public static int CRAGS_ID =  Biome.getIdForBiome(CRAGS);
+    public final int CRAGS_ID =  Biome.getIdForBiome(CRAGS);
 
 
     public GenLayerOceanCrags(long seed, GenLayer genLayer)
@@ -73,7 +73,7 @@ public class GenLayerOceanCrags extends GenLayer
         return aint1;
     }
 
-    public static boolean isSea(int i) {
+    public boolean isSea(int i) {
         return i == OCEAN_ID;
     }
     

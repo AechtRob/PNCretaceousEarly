@@ -15,10 +15,10 @@ public class GenLayerCretaceousEarlyAtlanticRavine extends GenLayer
 
 
     public Biome RAVINE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_atlantic_deep"));
-    public int RAVINE_ID = Biome.getIdForBiome(RAVINE);
+    public final int RAVINE_ID = Biome.getIdForBiome(RAVINE);
 
     public Biome ATLANTIC = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_atlantic"));
-    public int ATLANTIC_ID = Biome.getIdForBiome(ATLANTIC);
+    public final int ATLANTIC_ID = Biome.getIdForBiome(ATLANTIC);
 
     public GenLayerCretaceousEarlyAtlanticRavine(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)
     {

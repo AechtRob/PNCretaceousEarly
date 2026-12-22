@@ -9,16 +9,16 @@ public class GenLayerAustroAntarcticCraterTransition extends GenLayer
 {
 
     public Biome CRATER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_crater"));
-    public int CRATER_ID =  Biome.getIdForBiome(CRATER);
+    public final int CRATER_ID =  Biome.getIdForBiome(CRATER);
 
     public Biome CRATER_TRANSITION = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_crater_rim"));
-    public int CRATER_TRANSITION_ID =  Biome.getIdForBiome(CRATER_TRANSITION);
+    public final int CRATER_TRANSITION_ID =  Biome.getIdForBiome(CRATER_TRANSITION);
 
     public Biome PODOCARP_LAKE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes"));
-    public int PODOCARP_LAKE_ID =  Biome.getIdForBiome(PODOCARP_LAKE);
+    public final int PODOCARP_LAKE_ID =  Biome.getIdForBiome(PODOCARP_LAKE);
 
     public Biome PODOCARP_LAKE_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes_edge"));
-    public int PODOCARP_LAKE_EDGE_ID =  Biome.getIdForBiome(PODOCARP_LAKE_EDGE);
+    public final int PODOCARP_LAKE_EDGE_ID =  Biome.getIdForBiome(PODOCARP_LAKE_EDGE);
 
 
     public GenLayerAustroAntarcticCraterTransition(long seed, GenLayer genLayer)

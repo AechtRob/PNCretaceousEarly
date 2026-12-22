@@ -11,9 +11,9 @@ public class GenLayerCretaceousDiversifyOceanCrags extends GenLayer
 {
 
     public Biome CRAG = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_crags"));
-    public int CRAG_ID =  Biome.getIdForBiome(CRAG);
+    public final int CRAG_ID =  Biome.getIdForBiome(CRAG);
     public Biome CRAG_NOROOST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_crags_noroost"));
-    public int CRAG_NOROOST_ID =  Biome.getIdForBiome(CRAG_NOROOST);
+    public final int CRAG_NOROOST_ID =  Biome.getIdForBiome(CRAG_NOROOST);
 
     public GenLayerCretaceousDiversifyOceanCrags(long seed, GenLayer genLayer)
     {

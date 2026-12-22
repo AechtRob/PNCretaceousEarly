@@ -12,10 +12,10 @@ public class GenLayerCretaceousEarlyRiverMixAfricaFlatsSpecial extends GenLayer
     private final GenLayer riverPatternGeneratorChain;
 
     public Biome AFRO_FLATS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_flats"));
-    public int AFRO_FLATS_ID = Biome.getIdForBiome(AFRO_FLATS);
+    public final int AFRO_FLATS_ID = Biome.getIdForBiome(AFRO_FLATS);
 
     public Biome AFRO_FLATS_STREAM = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_creek_samerica_flats_stream"));
-    public int AFRO_FLATS_STREAM_ID = Biome.getIdForBiome(AFRO_FLATS_STREAM);
+    public final int AFRO_FLATS_STREAM_ID = Biome.getIdForBiome(AFRO_FLATS_STREAM);
 
 
     public GenLayerCretaceousEarlyRiverMixAfricaFlatsSpecial(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)

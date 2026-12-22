@@ -10,28 +10,28 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerCretaceousEarlyRiverBorderBanks extends GenLayer
 {
     public Biome RIVER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide_centre"));
-    public int RIVER_ID = Biome.getIdForBiome(RIVER);
+    public final int RIVER_ID = Biome.getIdForBiome(RIVER);
     public Biome RIVER_BANKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide"));
-    public int RIVER_BANKS_ID = Biome.getIdForBiome(RIVER_BANKS);
+    public final int RIVER_BANKS_ID = Biome.getIdForBiome(RIVER_BANKS);
 
     public Biome SAMERICA_ARID = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_arid"));
-    public int SAMERICA_ARID_ID =  Biome.getIdForBiome(SAMERICA_ARID);
+    public final int SAMERICA_ARID_ID =  Biome.getIdForBiome(SAMERICA_ARID);
     public Biome SAMERICA_ARID_SPIKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_arid_spikes"));
-    public int SAMERICA_ARID_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_ARID_SPIKES);
+    public final int SAMERICA_ARID_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_ARID_SPIKES);
     public Biome SAMERICA_DESERT_LOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_low"));
-    public int SAMERICA_DESERT_LOW_ID =  Biome.getIdForBiome(SAMERICA_DESERT_LOW);
+    public final int SAMERICA_DESERT_LOW_ID =  Biome.getIdForBiome(SAMERICA_DESERT_LOW);
     public Biome SAMERICA_DESERT_SPIKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_spikes"));
-    public int SAMERICA_DESERT_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SPIKES);
+    public final int SAMERICA_DESERT_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SPIKES);
     public Biome SAMERICA_FLATS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_flats"));
-    public int SAMERICA_FLATS_ID =  Biome.getIdForBiome(SAMERICA_FLATS);
+    public final int SAMERICA_FLATS_ID =  Biome.getIdForBiome(SAMERICA_FLATS);
     public Biome SAMERICA_PATAGONIA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_patagonia"));
-    public int SAMERICA_PATAGONIA_ID =  Biome.getIdForBiome(SAMERICA_PATAGONIA);
+    public final int SAMERICA_PATAGONIA_ID =  Biome.getIdForBiome(SAMERICA_PATAGONIA);
     public Biome SAMERICA_DESERT_SAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_sandy_desert"));
-    public int SAMERICA_DESERT_SAND_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SAND);
+    public final int SAMERICA_DESERT_SAND_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SAND);
     public Biome SAMERICA_DESERT_SAND_SPIKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_sandy_desert_spikes"));
-    public int SAMERICA_DESERT_SAND_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SAND_SPIKES);
+    public final int SAMERICA_DESERT_SAND_SPIKES_ID =  Biome.getIdForBiome(SAMERICA_DESERT_SAND_SPIKES);
     public Biome SAMERICA_DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica"));
-    public int SAMERICA_DESERT_ID =  Biome.getIdForBiome(SAMERICA_DESERT);
+    public final int SAMERICA_DESERT_ID =  Biome.getIdForBiome(SAMERICA_DESERT);
 
     public GenLayerCretaceousEarlyRiverBorderBanks(long seed, GenLayer genLayer)
     {

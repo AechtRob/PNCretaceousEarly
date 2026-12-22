@@ -10,9 +10,9 @@ import net.pncretaceousearly.world.biome.cretaceousearly.BiomeEarlyCretaceousLan
 public class GenLayerCretaceousPhryganaLakes extends GenLayer {
 
     public static Biome PHRYGANA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_phyrgana"));
-    public static int CRETACEOUS_PHRYGANA_ID =  Biome.getIdForBiome(PHRYGANA);
+    public final int CRETACEOUS_PHRYGANA_ID =  Biome.getIdForBiome(PHRYGANA);
     public static Biome PHRYGANA_LAKE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_phyrgana_lake"));
-    public static int CRETACEOUS_PHRYGANA_LAKES_ID =  Biome.getIdForBiome(PHRYGANA_LAKE);
+    public final int CRETACEOUS_PHRYGANA_LAKES_ID =  Biome.getIdForBiome(PHRYGANA_LAKE);
 
     private final int CretaceousPhryganaBiomes[] = new int[] {
             CRETACEOUS_PHRYGANA_ID,

@@ -11,11 +11,11 @@ import net.pncretaceousearly.world.biome.cretaceousearly.BiomeEarlyCretaceousLan
 public class GenLayerYixianDead extends GenLayer {
 
     public Biome YIXIAN_A = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_lakes_a"));
-    public int YIXIAN_A_ID =  Biome.getIdForBiome(YIXIAN_A);
+    public final int YIXIAN_A_ID =  Biome.getIdForBiome(YIXIAN_A);
     public Biome YIXIAN_B = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_lakes_b"));
-    public int YIXIAN_B_ID =  Biome.getIdForBiome(YIXIAN_B);
+    public final int YIXIAN_B_ID =  Biome.getIdForBiome(YIXIAN_B);
     public Biome YIXIAN_DEAD = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_lakes_dead"));
-    public int YIXIAN_DEAD_ID =  Biome.getIdForBiome(YIXIAN_DEAD);
+    public final int YIXIAN_DEAD_ID =  Biome.getIdForBiome(YIXIAN_DEAD);
 
     private final int YixianBiomes1[] = new int[] {
             YIXIAN_A_ID,

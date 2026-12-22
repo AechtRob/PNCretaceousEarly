@@ -9,13 +9,13 @@ public class GenLayerAsiaShrublands2 extends GenLayer
 {
 
     public static Biome SHRUBLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland"));
-    public static int SHRUBLAND_ID =  Biome.getIdForBiome(SHRUBLAND);
+    public final int SHRUBLAND_ID =  Biome.getIdForBiome(SHRUBLAND);
 
     public static Biome DUNES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland_dunes"));
-    public static int DUNES_ID =  Biome.getIdForBiome(DUNES);
+    public final int DUNES_ID =  Biome.getIdForBiome(DUNES);
 
     public static Biome SPRINGS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland_springs"));
-    public static int SPRINGS_ID =  Biome.getIdForBiome(SPRINGS);
+    public final int SPRINGS_ID =  Biome.getIdForBiome(SPRINGS);
 
 
     public GenLayerAsiaShrublands2(long seed, GenLayer genLayer)

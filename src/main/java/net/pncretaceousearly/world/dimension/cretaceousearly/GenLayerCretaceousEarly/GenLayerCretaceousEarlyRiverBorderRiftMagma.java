@@ -10,10 +10,10 @@ public class GenLayerCretaceousEarlyRiverBorderRiftMagma extends GenLayer
 
 
     public Biome RIVER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide_centre"));
-    public int RIVER_ID = Biome.getIdForBiome(RIVER);
+    public final int RIVER_ID = Biome.getIdForBiome(RIVER);
 
     public Biome MAGMA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide_rift"));
-    public int MAGMA_ID = Biome.getIdForBiome(MAGMA);
+    public final int MAGMA_ID = Biome.getIdForBiome(MAGMA);
 
     public GenLayerCretaceousEarlyRiverBorderRiftMagma(long seed, GenLayer genLayer)
     {

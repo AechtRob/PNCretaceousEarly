@@ -9,19 +9,19 @@ public class GenLayerSAmericanDesertSpikes extends GenLayer
 {
 
     public static Biome SAMERICAN_DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica"));
-    public static int SAMERICAN_DESERT_ID =  Biome.getIdForBiome(SAMERICAN_DESERT);
+    public final int SAMERICAN_DESERT_ID =  Biome.getIdForBiome(SAMERICAN_DESERT);
 
     public static Biome SAMERICAN_SWAMPY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_low"));
-    public static int SAMERICAN_SWAMPY_ID =  Biome.getIdForBiome(SAMERICAN_SWAMPY);
+    public final int SAMERICAN_SWAMPY_ID =  Biome.getIdForBiome(SAMERICAN_SWAMPY);
 
     public static Biome SAMERICAN_SPIKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_spikes"));
-    public static int SAMERICAN_SPIKES_ID =  Biome.getIdForBiome(SAMERICAN_SPIKES);
+    public final int SAMERICAN_SPIKES_ID =  Biome.getIdForBiome(SAMERICAN_SPIKES);
 
     public static Biome SAMERICAN_ARID = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_arid"));
-    public static int SAMERICAN_ARID_ID =  Biome.getIdForBiome(SAMERICAN_ARID);
+    public final int SAMERICAN_ARID_ID =  Biome.getIdForBiome(SAMERICAN_ARID);
 
     public static Biome SAMERICAN_ARID_SPIKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_arid_spikes"));
-    public static int SAMERICAN_ARID_SPIKES_ID =  Biome.getIdForBiome(SAMERICAN_ARID_SPIKES);
+    public final int SAMERICAN_ARID_SPIKES_ID =  Biome.getIdForBiome(SAMERICAN_ARID_SPIKES);
 
     public GenLayerSAmericanDesertSpikes(long seed, GenLayer genLayer)
     {

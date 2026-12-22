@@ -9,15 +9,15 @@ public class GenLayerCretaceousEarlyYixianRim extends GenLayer
 {
 
     public static Biome ASIA_YIXIAN_HIGHLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_highland"));
-    public static int ASIA_YIXIAN_HIGHLAND_ID =  Biome.getIdForBiome(ASIA_YIXIAN_HIGHLAND);
+    public final int ASIA_YIXIAN_HIGHLAND_ID =  Biome.getIdForBiome(ASIA_YIXIAN_HIGHLAND);
     public static Biome ASIA_YIXIAN_MOUNTAINS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_mountains"));
-    public static int ASIA_YIXIAN_MOUNTAINS_ID =  Biome.getIdForBiome(ASIA_YIXIAN_MOUNTAINS);
+    public final int ASIA_YIXIAN_MOUNTAINS_ID =  Biome.getIdForBiome(ASIA_YIXIAN_MOUNTAINS);
 
     public static Biome ASIA_YIXIAN_LAKES_A = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_lakes_a"));
-    public static int ASIA_YIXIAN_LAKES_A_ID =  Biome.getIdForBiome(ASIA_YIXIAN_LAKES_A);
+    public final int ASIA_YIXIAN_LAKES_A_ID =  Biome.getIdForBiome(ASIA_YIXIAN_LAKES_A);
 
     public static Biome ASIA_YIXIAN_LAKES_B = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_yixian_lakes_b"));
-    public static int ASIA_YIXIAN_LAKES_B_ID =  Biome.getIdForBiome(ASIA_YIXIAN_LAKES_B);
+    public final int ASIA_YIXIAN_LAKES_B_ID =  Biome.getIdForBiome(ASIA_YIXIAN_LAKES_B);
 
     public GenLayerCretaceousEarlyYixianRim(long seed, GenLayer genLayer)
     {

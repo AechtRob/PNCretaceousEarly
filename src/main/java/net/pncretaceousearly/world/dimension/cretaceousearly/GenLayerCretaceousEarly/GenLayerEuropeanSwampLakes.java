@@ -9,10 +9,10 @@ public class GenLayerEuropeanSwampLakes extends GenLayer
 {
 
     public static Biome EURO_LAKE_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_swamp_lakes_edge"));
-    public static int EURO_LAKE_EDGE_ID =  Biome.getIdForBiome(EURO_LAKE_EDGE);
+    public final int EURO_LAKE_EDGE_ID =  Biome.getIdForBiome(EURO_LAKE_EDGE);
 
     public static Biome EURO_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_europe_swamp_lakes"));
-    public static int EURO_LAKES_ID =  Biome.getIdForBiome(EURO_LAKES);
+    public final int EURO_LAKES_ID =  Biome.getIdForBiome(EURO_LAKES);
 
 
     public GenLayerEuropeanSwampLakes(long seed, GenLayer genLayer)

@@ -11,7 +11,7 @@ import net.minecraft.world.gen.layer.IntCache;
 {
 
     public Biome AUS_INLAND_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_inland_sea_australia"));
-    public int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
+    public final int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
 
     public GenLayerAddInlandSeas2(long seed, GenLayer genLayer)
     {

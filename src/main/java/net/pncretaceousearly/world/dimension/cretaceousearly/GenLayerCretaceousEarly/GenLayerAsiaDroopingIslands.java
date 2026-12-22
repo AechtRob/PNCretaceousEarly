@@ -11,10 +11,10 @@ public class GenLayerAsiaDroopingIslands extends GenLayer {
 
 
     public static Biome ASIA_DROOPING = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_drooping_swamp"));
-    public static int ASIA_DROOPING_ID =  Biome.getIdForBiome(ASIA_DROOPING);
+    public final int ASIA_DROOPING_ID =  Biome.getIdForBiome(ASIA_DROOPING);
 
     public static Biome ASIA_ISLANDS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_drooping_swamp_mound"));
-    public static int ASIA_ISLANDS_ID =  Biome.getIdForBiome(ASIA_ISLANDS);
+    public final int ASIA_ISLANDS_ID =  Biome.getIdForBiome(ASIA_ISLANDS);
 
     private final int[] DroopingBiomes = new int[] {
             ASIA_DROOPING_ID,

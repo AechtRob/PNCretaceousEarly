@@ -9,10 +9,10 @@ public class GenLayerAfricaPinnacles extends GenLayer
 {
 
     public static Biome AFRO_PINNACLES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_pinnacles"));
-    public static int AFRO_PINNACLES_ID =  Biome.getIdForBiome(AFRO_PINNACLES);
+    public final int AFRO_PINNACLES_ID =  Biome.getIdForBiome(AFRO_PINNACLES);
 
     public static Biome AFRO_PEAKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_peaks"));
-    public static int AFRO_PEAKS_ID =  Biome.getIdForBiome(AFRO_PEAKS);
+    public final int AFRO_PEAKS_ID =  Biome.getIdForBiome(AFRO_PEAKS);
 
 
     public GenLayerAfricaPinnacles(long seed, GenLayer genLayer)

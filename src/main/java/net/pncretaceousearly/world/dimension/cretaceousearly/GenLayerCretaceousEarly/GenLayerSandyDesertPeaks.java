@@ -9,10 +9,10 @@ public class GenLayerSandyDesertPeaks extends GenLayer
 {
 
     public static Biome DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_sandy_desert"));
-    public static int DESERT_ID =  Biome.getIdForBiome(DESERT);
+    public final int DESERT_ID =  Biome.getIdForBiome(DESERT);
 
     public static Biome PEAKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_sandy_desert_spikes"));
-    public static int PEAKS_ID =  Biome.getIdForBiome(PEAKS);
+    public final int PEAKS_ID =  Biome.getIdForBiome(PEAKS);
 
 
     public GenLayerSandyDesertPeaks(long seed, GenLayer genLayer)

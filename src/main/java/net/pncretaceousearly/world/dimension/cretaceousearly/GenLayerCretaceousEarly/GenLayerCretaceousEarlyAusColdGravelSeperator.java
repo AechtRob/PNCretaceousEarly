@@ -9,11 +9,11 @@ public class GenLayerCretaceousEarlyAusColdGravelSeperator extends GenLayer
 {
 
     public Biome DIVIDER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_divider"));
-    public int DIVIDER_ID = Biome.getIdForBiome(DIVIDER);
+    public final int DIVIDER_ID = Biome.getIdForBiome(DIVIDER);
     public Biome PADDOCK_SNOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"));
-    public int PADDOCK_SNOW_ID = Biome.getIdForBiome(PADDOCK_SNOW);
+    public final int PADDOCK_SNOW_ID = Biome.getIdForBiome(PADDOCK_SNOW);
     public Biome FOREST_SNOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_winter"));
-    public int FOREST_SNOW_ID = Biome.getIdForBiome(FOREST_SNOW);
+    public final int FOREST_SNOW_ID = Biome.getIdForBiome(FOREST_SNOW);
 
     public GenLayerCretaceousEarlyAusColdGravelSeperator(long seed, GenLayer genLayer)
     {

@@ -9,14 +9,14 @@ public class GenLayerNorthAmericaMountains0 extends GenLayer
 {
 
     public static Biome N_AMERICA_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica"));
-    public static int N_AMERICA_LAND_ID =  Biome.getIdForBiome(N_AMERICA_LAND);
+    public final int N_AMERICA_LAND_ID =  Biome.getIdForBiome(N_AMERICA_LAND);
     public static Biome N_AMERICA_LAND_2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_forest"));
-    public static int N_AMERICA_LAND_2_ID =  Biome.getIdForBiome(N_AMERICA_LAND_2);
+    public final int N_AMERICA_LAND_2_ID =  Biome.getIdForBiome(N_AMERICA_LAND_2);
     public static Biome N_AMERICA_LAND_3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_lagoons"));
-    public static int N_AMERICA_LAND_3_ID =  Biome.getIdForBiome(N_AMERICA_LAND_3);
+    public final int N_AMERICA_LAND_3_ID =  Biome.getIdForBiome(N_AMERICA_LAND_3);
 
     public static Biome N_AMERICA_UPLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_namerica_transition"));
-    public static int N_AMERICA_UPLAND_ID =  Biome.getIdForBiome(N_AMERICA_UPLAND);
+    public final int N_AMERICA_UPLAND_ID =  Biome.getIdForBiome(N_AMERICA_UPLAND);
 
 
     public GenLayerNorthAmericaMountains0(long seed, GenLayer genLayer)

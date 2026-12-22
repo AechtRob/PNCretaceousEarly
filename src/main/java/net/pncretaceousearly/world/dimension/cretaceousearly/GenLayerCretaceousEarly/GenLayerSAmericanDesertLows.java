@@ -9,10 +9,10 @@ public class GenLayerSAmericanDesertLows extends GenLayer
 {
 
     public static Biome SAMERICAN_DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica"));
-    public static int SAMERICAN_DESERT_ID =  Biome.getIdForBiome(SAMERICAN_DESERT);
+    public final int SAMERICAN_DESERT_ID =  Biome.getIdForBiome(SAMERICAN_DESERT);
 
     public static Biome SAMERICAN_DESERT_LOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_low"));
-    public static int SAMERICAN_DESERT_LOW_ID =  Biome.getIdForBiome(SAMERICAN_DESERT_LOW);
+    public final int SAMERICAN_DESERT_LOW_ID =  Biome.getIdForBiome(SAMERICAN_DESERT_LOW);
 
 
     public GenLayerSAmericanDesertLows(long seed, GenLayer genLayer)

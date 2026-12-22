@@ -15,7 +15,6 @@ import net.minecraft.world.gen.layer.GenLayer;
 import net.minecraft.world.gen.layer.IntCache;
 import net.minecraft.world.storage.WorldInfo;
 import net.pncretaceousearly.world.biome.cretaceousearly.BiomeEarlyCretaceousOcean;
-import net.pncretaceousearly.world.dimension.cretaceousearly.GenLayerCretaceousEarly.GenLayerRevCretaceousEarly;
 import net.pncretaceousearly.world.dimension.cretaceousearly.GenLayerCretaceousEarly.GenLayerRevCretaceousEarly2;
 
 import javax.annotation.Nullable;

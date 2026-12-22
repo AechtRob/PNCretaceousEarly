@@ -11,22 +11,22 @@ public class GenLayerAustroAntarcticCrater extends GenLayer
 {
 
     public Biome CRATERABLE_1 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_paddock"));
-    public int CRATERABLE_1_ID =  Biome.getIdForBiome(CRATERABLE_1);
+    public final int CRATERABLE_1_ID =  Biome.getIdForBiome(CRATERABLE_1);
     public Biome CRATERABLE_2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_winter"));
-    public int CRATERABLE_2_ID =  Biome.getIdForBiome(CRATERABLE_2);
+    public final int CRATERABLE_2_ID =  Biome.getIdForBiome(CRATERABLE_2);
 //    public Biome CRATERABLE_3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes_edge"));
 //    public int CRATERABLE_3_ID =  Biome.getIdForBiome(CRATERABLE_3);
 //    public Biome CRATERABLE_4 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes"));
 //    public int CRATERABLE_4_ID =  Biome.getIdForBiome(CRATERABLE_4);
     public Biome CRATERABLE_5 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_divider"));
-    public int CRATERABLE_5_ID =  Biome.getIdForBiome(CRATERABLE_5);
+    public final int CRATERABLE_5_ID =  Biome.getIdForBiome(CRATERABLE_5);
     public Biome CRATERABLE_6 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_paddock_winter"));
-    public int CRATERABLE_6_ID =  Biome.getIdForBiome(CRATERABLE_6);
+    public final int CRATERABLE_6_ID =  Biome.getIdForBiome(CRATERABLE_6);
     public Biome CRATERABLE_7 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica"));
-    public int CRATERABLE_7_ID =  Biome.getIdForBiome(CRATERABLE_7);
+    public final int CRATERABLE_7_ID =  Biome.getIdForBiome(CRATERABLE_7);
 
     public Biome CRATER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_crater"));
-    public int CRATER_ID =  Biome.getIdForBiome(CRATER);
+    public final int CRATER_ID =  Biome.getIdForBiome(CRATER);
 
     public GenLayerAustroAntarcticCrater(long seed, GenLayer genLayer)
     {

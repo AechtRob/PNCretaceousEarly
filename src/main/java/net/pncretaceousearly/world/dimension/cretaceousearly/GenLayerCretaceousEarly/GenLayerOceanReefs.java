@@ -10,11 +10,11 @@ public class GenLayerOceanReefs extends GenLayer
 
 
     public static Biome RUDIST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys_rudist"));
-    public static int RUDIST_ID =  Biome.getIdForBiome(RUDIST);
+    public final int RUDIST_ID =  Biome.getIdForBiome(RUDIST);
     public static Biome CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys_coral"));
-    public static int CORAL_ID =  Biome.getIdForBiome(CORAL);
+    public final int CORAL_ID =  Biome.getIdForBiome(CORAL);
     public static Biome TETHYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_ocean_shore_tethys"));
-    public static int TETHYS_ID =  Biome.getIdForBiome(TETHYS);
+    public final int TETHYS_ID =  Biome.getIdForBiome(TETHYS);
 
     public GenLayerOceanReefs(long seed, GenLayer genLayer)
     {
@@ -60,7 +60,7 @@ public class GenLayerOceanReefs extends GenLayer
     }
 
 
-    public static boolean isTethys(int i) {
+    public boolean isTethys(int i) {
         return i == TETHYS_ID;
     }
     

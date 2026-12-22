@@ -12,10 +12,10 @@ public class GenLayerCretaceousEarlyRiverMixAfricaSpecial extends GenLayer
     private final GenLayer riverPatternGeneratorChain;
 
     public Biome AFRO_BROWNSTONE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa"));
-    public int AFRO_BROWNSTONE_ID = Biome.getIdForBiome(AFRO_BROWNSTONE);
+    public final int AFRO_BROWNSTONE_ID = Biome.getIdForBiome(AFRO_BROWNSTONE);
 
     public Biome AFRO_VALLEYS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_valley"));
-    public int AFRO_VALLEYS_ID = Biome.getIdForBiome(AFRO_VALLEYS);
+    public final int AFRO_VALLEYS_ID = Biome.getIdForBiome(AFRO_VALLEYS);
 
 
     public GenLayerCretaceousEarlyRiverMixAfricaSpecial(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)

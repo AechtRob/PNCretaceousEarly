@@ -9,10 +9,10 @@ public class GenLayerAustroAntarcticHighLakes2 extends GenLayer
 {
 
     public static Biome AUSTRO_LAKE_PEAKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes_peaks"));
-    public static int AUSTRO_LAKE_PEAKS_ID =  Biome.getIdForBiome(AUSTRO_LAKE_PEAKS);
+    public final int AUSTRO_LAKE_PEAKS_ID =  Biome.getIdForBiome(AUSTRO_LAKE_PEAKS);
 
     public static Biome AUSTRO_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes"));
-    public static int AUSTRO_LAKES_ID =  Biome.getIdForBiome(AUSTRO_LAKES);
+    public final int AUSTRO_LAKES_ID =  Biome.getIdForBiome(AUSTRO_LAKES);
 
 
     public GenLayerAustroAntarcticHighLakes2(long seed, GenLayer genLayer)

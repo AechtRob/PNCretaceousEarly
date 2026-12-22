@@ -9,10 +9,10 @@ public class GenLayerCretaceousEarlySeperateAsiaHillsBiomes extends GenLayer
 {
 
     public static Biome STEPPE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_barren_hills"));
-    public static int STEPPE_ID =  Biome.getIdForBiome(STEPPE);
+    public final int STEPPE_ID =  Biome.getIdForBiome(STEPPE);
 
     public static Biome REFUGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_refugium"));
-    public static int REFUGE_ID =  Biome.getIdForBiome(REFUGE);
+    public final int REFUGE_ID =  Biome.getIdForBiome(REFUGE);
 
     public GenLayerCretaceousEarlySeperateAsiaHillsBiomes(long seed, GenLayer genLayer)
     {

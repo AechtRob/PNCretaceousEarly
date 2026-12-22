@@ -9,11 +9,11 @@ public class GenLayerCretaceousDiversifyAustroAntarctica5 extends GenLayer
 {
 
     public Biome EARLY_CRETACEOUS_AUSTRO_FOREST= Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica"));
-    public int EARLY_CRETACEOUS_AUSTRO_FOREST_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_FOREST);
+    public final int EARLY_CRETACEOUS_AUSTRO_FOREST_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_FOREST);
     public Biome EARLY_CRETACEOUS_AUSTRO_PADDOCK = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_paddock"));
-    public int EARLY_CRETACEOUS_AUSTRO_PADDOCK_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_PADDOCK);
+    public final int EARLY_CRETACEOUS_AUSTRO_PADDOCK_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_PADDOCK);
     public Biome EARLY_CRETACEOUS_AUSTRO_LAKE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes"));
-    public int EARLY_CRETACEOUS_AUSTRO_LAKE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_LAKE);
+    public final int EARLY_CRETACEOUS_AUSTRO_LAKE_ID =  Biome.getIdForBiome(EARLY_CRETACEOUS_AUSTRO_LAKE);
 
     public GenLayerCretaceousDiversifyAustroAntarctica5(long seed, GenLayer genLayer)
     {

@@ -9,9 +9,9 @@ public class GenLayerCretaceousEarlyPodocarpLakeEdge extends GenLayer
 {
 
     public Biome EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes_edge"));
-    public int EDGE_ID = Biome.getIdForBiome(EDGE);
+    public final int EDGE_ID = Biome.getIdForBiome(EDGE);
     public Biome LAKE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica_lakes"));
-    public int LAKE_ID = Biome.getIdForBiome(LAKE);
+    public final int LAKE_ID = Biome.getIdForBiome(LAKE);
 
     public GenLayerCretaceousEarlyPodocarpLakeEdge(long seed, GenLayer genLayer)
     {

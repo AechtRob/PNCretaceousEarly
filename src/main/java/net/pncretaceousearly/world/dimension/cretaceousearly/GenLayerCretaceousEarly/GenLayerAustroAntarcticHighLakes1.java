@@ -9,16 +9,16 @@ public class GenLayerAustroAntarcticHighLakes1 extends GenLayer
 {
 
     public static Biome AUSTRO_LAKE_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes_rim_inner"));
-    public static int AUSTRO_LAKE_EDGE_ID =  Biome.getIdForBiome(AUSTRO_LAKE_EDGE);
+    public final int AUSTRO_LAKE_EDGE_ID =  Biome.getIdForBiome(AUSTRO_LAKE_EDGE);
 
     public static Biome AUSTRO_LAKE_EDGE_OUTER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes_rim_outer"));
-    public static int AUSTRO_LAKE_EDGE_OUTER_ID =  Biome.getIdForBiome(AUSTRO_LAKE_EDGE_OUTER);
+    public final int AUSTRO_LAKE_EDGE_OUTER_ID =  Biome.getIdForBiome(AUSTRO_LAKE_EDGE_OUTER);
 
     public static Biome AUSTRO_LAKE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes"));
-    public static int AUSTRO_LAKE_ID =  Biome.getIdForBiome(AUSTRO_LAKE);
+    public final int AUSTRO_LAKE_ID =  Biome.getIdForBiome(AUSTRO_LAKE);
 
     public static Biome AUSTRO_LAKE_PEAKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_subalpine_lakes_peaks"));
-    public static int AUSTRO_LAKE_PEAKS_ID =  Biome.getIdForBiome(AUSTRO_LAKE_PEAKS);
+    public final int AUSTRO_LAKE_PEAKS_ID =  Biome.getIdForBiome(AUSTRO_LAKE_PEAKS);
 
 
     public GenLayerAustroAntarcticHighLakes1(long seed, GenLayer genLayer)
@@ -68,7 +68,7 @@ public class GenLayerAustroAntarcticHighLakes1 extends GenLayer
         return aint1;
     }
 
-    public static boolean isBordered(int i) {
+    public boolean isBordered(int i) {
         return i == AUSTRO_LAKE_ID
                 || i == AUSTRO_LAKE_EDGE_ID
                 || i == AUSTRO_LAKE_PEAKS_ID;

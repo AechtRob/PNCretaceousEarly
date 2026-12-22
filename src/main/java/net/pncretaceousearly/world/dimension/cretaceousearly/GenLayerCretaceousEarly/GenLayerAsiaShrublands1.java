@@ -9,21 +9,21 @@ public class GenLayerAsiaShrublands1 extends GenLayer
 {
 
     public static Biome SHRUBLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland"));
-    public static int SHRUBLAND_ID =  Biome.getIdForBiome(SHRUBLAND);
+    public final int SHRUBLAND_ID =  Biome.getIdForBiome(SHRUBLAND);
 
     public static Biome DUNES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland_dunes"));
-    public static int DUNES_ID =  Biome.getIdForBiome(DUNES);
+    public final int DUNES_ID =  Biome.getIdForBiome(DUNES);
 
 
     public static Biome AUS_COAST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_coastal"));
-    public static int AUS_COAST_ID =  Biome.getIdForBiome(AUS_COAST);
+    public final int AUS_COAST_ID =  Biome.getIdForBiome(AUS_COAST);
 
     public static Biome AUS_DUNES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_coastal_dunes"));
-    public static int AUS_DUNES_ID =  Biome.getIdForBiome(AUS_DUNES);
+    public final int AUS_DUNES_ID =  Biome.getIdForBiome(AUS_DUNES);
 
 
     public static Biome OASIS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland_oasis"));
-    public static int OASIS_ID =  Biome.getIdForBiome(OASIS);
+    public final int OASIS_ID =  Biome.getIdForBiome(OASIS);
 
 
     public GenLayerAsiaShrublands1(long seed, GenLayer genLayer)

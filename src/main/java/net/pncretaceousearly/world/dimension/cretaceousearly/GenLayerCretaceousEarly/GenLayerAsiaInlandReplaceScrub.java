@@ -10,22 +10,22 @@ public class GenLayerAsiaInlandReplaceScrub extends GenLayer
 {
 
     public static Biome ASIA_DROOPING = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_drooping_swamp"));
-    public static int ASIA_DROOPING_ID =  Biome.getIdForBiome(ASIA_DROOPING);
+    public final int ASIA_DROOPING_ID =  Biome.getIdForBiome(ASIA_DROOPING);
     public static Biome ASIA_CENTRAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_barren_hills"));
-    public static int ASIA_CENTRAL_ID =  Biome.getIdForBiome(ASIA_CENTRAL);
+    public final int ASIA_CENTRAL_ID =  Biome.getIdForBiome(ASIA_CENTRAL);
 
     public static Biome ASIA_SHRUBLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_shrubland"));
-    public static int ASIA_SHRUBLAND_ID =  Biome.getIdForBiome(ASIA_SHRUBLAND);
+    public final int ASIA_SHRUBLAND_ID =  Biome.getIdForBiome(ASIA_SHRUBLAND);
     public static Biome ASIA_BANDED = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_banded_desert"));
-    public static int ASIA_BANDED_ID =  Biome.getIdForBiome(ASIA_BANDED);
+    public final int ASIA_BANDED_ID =  Biome.getIdForBiome(ASIA_BANDED);
 
     public static Biome PHRYGANA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_phyrgana"));
-    public static int PHRYGANA_ID =  Biome.getIdForBiome(PHRYGANA);
+    public final int PHRYGANA_ID =  Biome.getIdForBiome(PHRYGANA);
     public static Biome PHRYGANA_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_asia_phyrgana_lake"));
-    public static int PHRYGANA_LAKES_ID =  Biome.getIdForBiome(PHRYGANA_LAKES);
+    public final int PHRYGANA_LAKES_ID =  Biome.getIdForBiome(PHRYGANA_LAKES);
 
     public static Biome ASIA_REFUGIUM = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_refugium"));
-    public static int ASIA_REFUGIUM_ID =  Biome.getIdForBiome(ASIA_REFUGIUM);
+    public final int ASIA_REFUGIUM_ID =  Biome.getIdForBiome(ASIA_REFUGIUM);
 
 
     public GenLayerAsiaInlandReplaceScrub(long seed, GenLayer genLayer)
@@ -98,7 +98,7 @@ public class GenLayerAsiaInlandReplaceScrub extends GenLayer
         return aint1;
     }
 
-    public static boolean toReplace(int i) {
+    public boolean toReplace(int i) {
         return i == PHRYGANA_ID
                 || i == PHRYGANA_LAKES_ID;
     }

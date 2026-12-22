@@ -9,9 +9,9 @@ public class GenLayerAddInlandSeaBorder extends GenLayer
 {
 
     public Biome AUS_INLAND_SEA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_inland_sea_australia"));
-    public int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
+    public final int AUS_INLAND_SEA_ID =  Biome.getIdForBiome(AUS_INLAND_SEA);
     public Biome AUS_LAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_australia_antarctica"));
-    public int AUS_LAND_ID =  Biome.getIdForBiome(AUS_LAND);
+    public final int AUS_LAND_ID =  Biome.getIdForBiome(AUS_LAND);
 
 
     public GenLayerAddInlandSeaBorder(long seed, GenLayer genLayer)

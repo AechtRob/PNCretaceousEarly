@@ -9,10 +9,10 @@ public class GenLayerAfricaPeaks extends GenLayer
 {
 
     public static Biome AFRO_MOUNTAINS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa"));
-    public static int AFRO_MOUNTAINS_ID =  Biome.getIdForBiome(AFRO_MOUNTAINS);
+    public final int AFRO_MOUNTAINS_ID =  Biome.getIdForBiome(AFRO_MOUNTAINS);
 
     public static Biome AFRO_PEAKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_peaks"));
-    public static int AFRO_PEAKS_ID =  Biome.getIdForBiome(AFRO_PEAKS);
+    public final int AFRO_PEAKS_ID =  Biome.getIdForBiome(AFRO_PEAKS);
 
 
     public GenLayerAfricaPeaks(long seed, GenLayer genLayer)

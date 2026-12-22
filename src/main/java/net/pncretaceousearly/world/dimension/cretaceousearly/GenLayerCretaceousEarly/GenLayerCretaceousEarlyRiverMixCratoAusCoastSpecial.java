@@ -12,31 +12,31 @@ public class GenLayerCretaceousEarlyRiverMixCratoAusCoastSpecial extends GenLaye
     private final GenLayer riverPatternGeneratorChain;
 
     public Biome CRATO_SWAMP = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica"));
-    public int CRATO_SWAMP_ID = Biome.getIdForBiome(CRATO_SWAMP);
+    public final int CRATO_SWAMP_ID = Biome.getIdForBiome(CRATO_SWAMP);
     public Biome CRATO_SWAMP_LOW = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_samerica_desert_low"));
-    public int CRATO_SWAMP_LOW_ID = Biome.getIdForBiome(CRATO_SWAMP_LOW);
+    public final int CRATO_SWAMP_LOW_ID = Biome.getIdForBiome(CRATO_SWAMP_LOW);
 
     public Biome AUS_BEACH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_austro_antarctic_coastal"));
-    public int AUS_BEACH_ID = Biome.getIdForBiome(AUS_BEACH);
+    public final int AUS_BEACH_ID = Biome.getIdForBiome(AUS_BEACH);
 
     public Biome TICOA = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_patagonia"));
-    public int TICOA_ID = Biome.getIdForBiome(TICOA);
+    public final int TICOA_ID = Biome.getIdForBiome(TICOA);
 
     public static Biome RIFT1 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide_centre"));
-    public static int RIFT1_ID =  Biome.getIdForBiome(RIFT1);
+    public final int RIFT1_ID =  Biome.getIdForBiome(RIFT1);
     public static Biome RIFT2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_south_america_creek_wide"));
-    public static int RIFT2_ID =  Biome.getIdForBiome(RIFT2);
+    public final int RIFT2_ID =  Biome.getIdForBiome(RIFT2);
 
 
     //Creeks to use:
     public Biome CRETACEOUS_EARLY_CREEK_CRATO = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_creek_south_america_desert"));
-    public int CRETACEOUS_EARLY_CREEK_CRATO_ID = Biome.getIdForBiome(CRETACEOUS_EARLY_CREEK_CRATO);
+    public final int CRETACEOUS_EARLY_CREEK_CRATO_ID = Biome.getIdForBiome(CRETACEOUS_EARLY_CREEK_CRATO);
 
     public Biome AUS_BEACH_CREEK = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_creek_austro_antarctic_coastal"));
-    public int AUS_BEACH_CREEK_ID = Biome.getIdForBiome(AUS_BEACH_CREEK);
+    public final int AUS_BEACH_CREEK_ID = Biome.getIdForBiome(AUS_BEACH_CREEK);
 
     public Biome TICOA_CREEK = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_creek_south_america_patagonia"));
-    public int TICOA_CREEK_ID = Biome.getIdForBiome(TICOA_CREEK);
+    public final int TICOA_CREEK_ID = Biome.getIdForBiome(TICOA_CREEK);
 
     public GenLayerCretaceousEarlyRiverMixCratoAusCoastSpecial(long p_i2129_1_, GenLayer p_i2129_3_, GenLayer p_i2129_4_)
     {

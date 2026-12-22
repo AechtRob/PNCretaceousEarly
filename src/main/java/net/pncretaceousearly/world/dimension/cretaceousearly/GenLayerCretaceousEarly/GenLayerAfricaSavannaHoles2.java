@@ -9,10 +9,10 @@ public class GenLayerAfricaSavannaHoles2 extends GenLayer
 {
 
     public static Biome AFRO_HOLE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_savanna_hole"));
-    public static int AFRO_HOLE_ID =  Biome.getIdForBiome(AFRO_HOLE);
+    public final int AFRO_HOLE_ID =  Biome.getIdForBiome(AFRO_HOLE);
 
     public static Biome AFRO_HOLE_CENTER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_savanna_hole_centre"));
-    public static int AFRO_HOLE_CENTER_ID =  Biome.getIdForBiome(AFRO_HOLE_CENTER);
+    public final int AFRO_HOLE_CENTER_ID =  Biome.getIdForBiome(AFRO_HOLE_CENTER);
 
 
     public GenLayerAfricaSavannaHoles2(long seed, GenLayer genLayer)
