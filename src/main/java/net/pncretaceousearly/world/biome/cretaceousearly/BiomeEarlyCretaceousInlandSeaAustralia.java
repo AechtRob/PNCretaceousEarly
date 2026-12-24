@@ -69,6 +69,7 @@ public class BiomeEarlyCretaceousInlandSeaAustralia extends ElementsLepidodendro
 	    	return NULL_TREE;
 	    }
 
+		protected static final WorldGenThrombolite THROMBOLITE_GENERATOR = new WorldGenThrombolite();
 		protected static final WorldGenReef REEF_GENERATOR = new WorldGenReef();
 		protected static final WorldGenSingleStaticInWaterUpwards STATIC_GENERATOR = new WorldGenSingleStaticInWaterUpwards();
 		protected static final WorldGenSingleStaticInWaterRotational STATIC_ROTATIONAL_GENERATOR = new WorldGenSingleStaticInWaterRotational();
@@ -98,6 +99,12 @@ public class BiomeEarlyCretaceousInlandSeaAustralia extends ElementsLepidodendro
 						ROCK_PILES_GENERATOR.generate(worldIn, rand, blockpos);
 					}
 				}
+
+				if (rand.nextInt(5) == 0) {
+					int x = rand.nextInt(16) + 8;
+					int z = rand.nextInt(16) + 8;
+					THROMBOLITE_GENERATOR.generate(worldIn, rand, worldIn.getHeight(pos.add(x, 0, z)));
+				}
 			}
 
 
@@ -109,6 +116,15 @@ public class BiomeEarlyCretaceousInlandSeaAustralia extends ElementsLepidodendro
 					int k = rand.nextInt(16) + 8;
 					int l = rand.nextInt(worldIn.getHeight(pos.add(j, 0, k)).getY() + 32);
 					STATIC_GENERATOR.generate(BlockBivalveCream.block.getDefaultState(), worldIn, rand, pos.add(j, l, k), 1, 255, 0, 255);
+				}
+
+			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))
+				for (int i = 0; i < 2; ++i)
+				{
+					int j = rand.nextInt(16) + 8;
+					int k = rand.nextInt(16) + 8;
+					int l = rand.nextInt(worldIn.getHeight(pos.add(j, 0, k)).getY() + 32);
+					STATIC_GENERATOR.generate(BlockBivalvePinna.block.getDefaultState(), worldIn, rand, pos.add(j, l, k), 1, 255, 0, 255);
 				}
 
 			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))

@@ -65,6 +65,7 @@ public class BiomeEarlyCretaceousLandNAmericaShrubland extends ElementsLepidoden
 		}
 
 		protected static final WorldGenNullTree NULL_TREE = new WorldGenNullTree(false);
+		protected static final WorldGenDesmiophyllumTree DESMIOPHYLLUM_TREE = new WorldGenDesmiophyllumTree(false);
 		protected static final WorldGenAraucaritesTree ARAUCARITES_TREE = new WorldGenAraucaritesTree(false);
 		protected static final WorldGenScrubbyPineTree PINE_TREE = new WorldGenScrubbyPineTree(false);
 		protected static final WorldGenCedarTree CEDAR_TREE = new WorldGenCedarTree(false);
@@ -129,6 +130,9 @@ public class BiomeEarlyCretaceousLandNAmericaShrubland extends ElementsLepidoden
 		public WorldGenAbstractTree getRandomTreeFeature(Random rand)
 		{
 			if (rand.nextInt(8) == 0) {
+				if (rand.nextInt(6) == 0) {
+					return DESMIOPHYLLUM_TREE;
+				}
 				int i = rand.nextInt(5);
 				switch (i) {
 					case 0: default:

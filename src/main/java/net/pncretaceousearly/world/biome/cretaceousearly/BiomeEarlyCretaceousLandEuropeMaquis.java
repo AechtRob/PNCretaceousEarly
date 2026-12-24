@@ -60,6 +60,7 @@ public class BiomeEarlyCretaceousLandEuropeMaquis extends ElementsLepidodendronM
 		}
 
 		protected static final WorldGenNullTree NULL_TREE = new WorldGenNullTree(false);
+		protected static final WorldGenDesmiophyllumTree DESMIOPHYLLUM_TREE = new WorldGenDesmiophyllumTree(false);
 		protected static final WorldGenCedarTree CEDAR_TREE = new WorldGenCedarTree(false);
 		protected static final WorldGenScrubbyPineTree PINE_TREE = new WorldGenScrubbyPineTree(false);
 		protected static final WorldGenCycadopteris CYCADOPTERIS_TREE = new WorldGenCycadopteris(false);
@@ -94,6 +95,9 @@ public class BiomeEarlyCretaceousLandEuropeMaquis extends ElementsLepidodendronM
 		{
 			if (rand.nextInt(12) != 0) {
 				return CYCADOPTERIS_TREE;
+			}
+			if (rand.nextInt(12) == 0) {
+				return DESMIOPHYLLUM_TREE;
 			}
 			if (rand.nextInt(30) == 0) {
 				return PAGIOPHYLLUM_TREE;
