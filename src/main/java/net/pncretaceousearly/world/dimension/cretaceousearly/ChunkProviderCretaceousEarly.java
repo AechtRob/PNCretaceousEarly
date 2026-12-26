@@ -572,6 +572,17 @@ public class ChunkProviderCretaceousEarly implements IChunkGenerator {
         int k = (int) (noiseVal / 3.0D + 3.0D + rand.nextDouble() * 0.25D);
         int l = x & 15;
         int i1 = z & 15;
+        // Raise only exposed depressions on the inner rim before applying surface blocks.
+        if (biome == BiomeEarlyCretaceousAustroAntarcticLakesRimInner.biome) {
+            int ground = 255;
+            while (ground >= SEALEVEL && chunkPrimerIn.getBlockState(i1, ground, l).getMaterial() == Material.AIR) {
+                --ground;
+            }
+            for (int y = ground + 1; y <= ANTARCIC_LAKES_SEA_LEVEL; ++y) {
+                chunkPrimerIn.setBlockState(i1, y, l, STONE);
+            }
+        }
+
         BlockPos.MutableBlockPos blockpos$mutableblockpos = new BlockPos.MutableBlockPos();
         for (int j1 = 255; j1 >= 0; --j1) {
             IBlockState iblockstate5 = chunkPrimerIn.getBlockState(i1, j1, l);

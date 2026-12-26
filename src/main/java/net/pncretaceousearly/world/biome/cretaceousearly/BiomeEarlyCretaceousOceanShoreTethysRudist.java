@@ -38,7 +38,7 @@ public class BiomeEarlyCretaceousOceanShoreTethysRudist extends ElementsLepidode
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.WATER);
 	}
 
-	static class BiomeGenCustom extends BiomeCretaceousEarly {
+	public static class BiomeGenCustom extends BiomeCretaceousEarly {
 		public BiomeGenCustom() {
 			super(new BiomeProperties("E. Cretaceous Tethys Ocean Rudist Reefs").setRainfall(0.5F).setBaseHeight(-1.4F).setHeightVariation(0.02F));
 			setRegistryName("lepidodendron:cretaceous_early_ocean_shore_tethys_rudist");
