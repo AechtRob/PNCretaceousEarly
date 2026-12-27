@@ -27,6 +27,7 @@ public class GenLayerRevSplitAfroAmerica extends GenLayer {
             CRETACEOUS_EARLY_AFRICA_ID,
             CRETACEOUS_EARLY_AFRICA_ID,
             CRETACEOUS_EARLY_AFRICA_ID,
+            CRETACEOUS_EARLY_AFRICA_SWAMP_ID,
             CRETACEOUS_EARLY_AFRICA_SWAMP_ID
     };
 

@@ -15,6 +15,13 @@ public class GenLayerAfricaSavanna extends GenLayer
     public final int AFRO_SAVANNA_ID =  Biome.getIdForBiome(AFRO_SAVANNA);
 
 
+    private final int swampId = Biome.getIdForBiome(Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_swamp")));
+    private final int openSwampId = Biome.getIdForBiome(Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:cretaceous_early_africa_swamp_open")));
+
+    private boolean isSavannaNeighbour(int id) {
+        return id == AFRO_MOUNTAINS_ID || id == AFRO_SAVANNA_ID || id == swampId || id == openSwampId;
+    }
+
     public GenLayerAfricaSavanna(long seed, GenLayer genLayer)
     {
         super(seed);
@@ -45,14 +52,8 @@ public class GenLayerAfricaSavanna extends GenLayer
                     int k2 = aint[j + 1 + 1 + (i + 1) * (areaWidth + 2)];
                     int j3 = aint[j + 1 - 1 + (i + 1) * (areaWidth + 2)];
                     int i4 = aint[j + 1 + (i + 1 + 1) * (areaWidth + 2)];
-                    boolean flag = (
-                        (
-                        (l1 == AFRO_MOUNTAINS_ID || l1 == AFRO_SAVANNA_ID)
-                        && (k2 == AFRO_MOUNTAINS_ID || k2 == AFRO_SAVANNA_ID)
-                        && (j3 == AFRO_MOUNTAINS_ID || j3 == AFRO_SAVANNA_ID)
-                        && (i4 == AFRO_MOUNTAINS_ID || i4 == AFRO_SAVANNA_ID)
-                        )
-                    );
+                    boolean flag = isSavannaNeighbour(l1) && isSavannaNeighbour(k2)
+                            && isSavannaNeighbour(j3) && isSavannaNeighbour(i4);
                     if (flag)
                     {
                         aint1[j + i * areaWidth] = AfroBiomes[nextInt(AfroBiomes.length)];
