@@ -486,6 +486,7 @@ public class BiomeEarlyCretaceousCreekSAmericaWide extends ElementsLepidodendron
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

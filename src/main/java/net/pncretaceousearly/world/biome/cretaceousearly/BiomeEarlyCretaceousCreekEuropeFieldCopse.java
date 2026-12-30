@@ -412,6 +412,7 @@ public class BiomeEarlyCretaceousCreekEuropeFieldCopse extends ElementsLepidoden
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

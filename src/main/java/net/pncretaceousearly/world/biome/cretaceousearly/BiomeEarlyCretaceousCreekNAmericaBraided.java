@@ -37,6 +37,7 @@ public class BiomeEarlyCretaceousCreekNAmericaBraided extends ElementsLepidodend
 	@Override
 	public void init(FMLInitializationEvent event) {
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SWAMP);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.RIVER);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {

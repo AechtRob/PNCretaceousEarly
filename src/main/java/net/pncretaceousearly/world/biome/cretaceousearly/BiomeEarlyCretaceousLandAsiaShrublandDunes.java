@@ -34,7 +34,7 @@ public class BiomeEarlyCretaceousLandAsiaShrublandDunes extends ElementsLepidode
 	public void init(FMLInitializationEvent event) {
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.DRY);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HOT);
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SPARSE);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SANDY);
 	}
 

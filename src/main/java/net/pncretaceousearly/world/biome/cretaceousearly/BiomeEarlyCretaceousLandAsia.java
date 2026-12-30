@@ -514,6 +514,7 @@ public class BiomeEarlyCretaceousLandAsia extends ElementsLepidodendronMod.ModEl
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

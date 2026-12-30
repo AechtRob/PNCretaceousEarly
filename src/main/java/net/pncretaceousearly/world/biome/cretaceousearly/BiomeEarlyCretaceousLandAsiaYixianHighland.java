@@ -384,6 +384,7 @@ public class BiomeEarlyCretaceousLandAsiaYixianHighland extends ElementsLepidode
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

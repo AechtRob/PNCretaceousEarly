@@ -34,8 +34,7 @@ public class BiomeEarlyCretaceousLandNAmericaLagoons extends ElementsLepidodendr
 
 	@Override
 	public void init(FMLInitializationEvent event) {
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SWAMP);
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HILLS);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.BEACH);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {

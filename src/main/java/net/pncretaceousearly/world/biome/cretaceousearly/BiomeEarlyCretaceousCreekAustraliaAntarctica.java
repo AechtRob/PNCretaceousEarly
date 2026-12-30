@@ -375,6 +375,7 @@ public class BiomeEarlyCretaceousCreekAustraliaAntarctica extends ElementsLepido
 				}
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

@@ -353,6 +353,7 @@ public class BiomeEarlyCretaceousLandAustraliaAntarcticaPodocarpLake extends Ele
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

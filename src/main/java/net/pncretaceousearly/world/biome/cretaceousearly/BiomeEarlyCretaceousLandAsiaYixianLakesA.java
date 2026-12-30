@@ -38,6 +38,7 @@ public class BiomeEarlyCretaceousLandAsiaYixianLakesA extends ElementsLepidodend
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HILLS);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.WET);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.CONIFEROUS);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {
@@ -513,6 +514,7 @@ public class BiomeEarlyCretaceousLandAsiaYixianLakesA extends ElementsLepidodend
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

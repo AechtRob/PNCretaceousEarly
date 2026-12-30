@@ -37,6 +37,9 @@ public class BiomeEarlyCretaceousAustroAntarcticRainforest extends ElementsLepid
 	public void init(FMLInitializationEvent event) {
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.JUNGLE);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.LUSH);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.DENSE);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HOT);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {
@@ -509,6 +512,7 @@ public class BiomeEarlyCretaceousAustroAntarcticRainforest extends ElementsLepid
 				}
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

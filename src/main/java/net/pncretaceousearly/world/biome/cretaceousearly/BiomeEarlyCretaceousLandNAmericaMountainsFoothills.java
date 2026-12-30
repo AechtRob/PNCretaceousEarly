@@ -307,6 +307,7 @@ public class BiomeEarlyCretaceousLandNAmericaMountainsFoothills extends Elements
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

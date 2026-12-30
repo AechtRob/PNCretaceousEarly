@@ -40,6 +40,7 @@ public class BiomeEarlyCretaceousLandAsiaYixianLakesBurned extends ElementsLepid
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HILLS);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.WET);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.DEAD);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {

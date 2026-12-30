@@ -13,9 +13,7 @@ import net.minecraft.util.EnumFacing;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.WorldGenAbstractTree;
-import net.minecraftforge.common.BiomeDictionary;
 import net.minecraftforge.event.terraingen.DecorateBiomeEvent;
-import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 
 import java.util.Random;
@@ -31,12 +29,6 @@ public class BiomeEarlyCretaceousLandAustraliaAntarcticaColdDivider extends Elem
 	@Override
 	public void initElements() {
 		elements.biomes.add(() -> new BiomeGenCustom());
-	}
-
-	@Override
-	public void init(FMLInitializationEvent event) {
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.CONIFEROUS);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {

@@ -35,7 +35,7 @@ public class BiomeEarlyCretaceousCreekSAmericaWideCentreRift extends ElementsLep
 
 	@Override
 	public void init(FMLInitializationEvent event) {
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.RIVER);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.WATER);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {

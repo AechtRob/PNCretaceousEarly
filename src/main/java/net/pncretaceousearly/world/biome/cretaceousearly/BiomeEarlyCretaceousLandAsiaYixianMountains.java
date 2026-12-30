@@ -34,7 +34,8 @@ public class BiomeEarlyCretaceousLandAsiaYixianMountains extends ElementsLepidod
 	@Override
 	public void init(FMLInitializationEvent event) {
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HILLS);
-		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.FOREST);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.MOUNTAIN);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.COLD);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SNOWY);
 	}
 

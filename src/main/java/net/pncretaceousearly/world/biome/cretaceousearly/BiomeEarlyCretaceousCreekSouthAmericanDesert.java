@@ -41,6 +41,7 @@ public class BiomeEarlyCretaceousCreekSouthAmericanDesert extends ElementsLepido
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.HOT);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.WASTELAND);
 		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.SAVANNA);
+		BiomeDictionary.addTypes(biome, BiomeDictionary.Type.RIVER);
 	}
 
 	static class BiomeGenCustom extends BiomeCretaceousEarly {
